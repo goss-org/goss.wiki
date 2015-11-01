@@ -16,12 +16,14 @@ Used the following script to generate the goss.json file [goss_generate_bench.sh
 ## Results
 
 ```bash
+# With warm FS cache the results are near instantaneous
 $ time goss validate --format nagios
 GOSS OK - Count: 929, Failed: 0, Duration: 0.078s
 
 real    0m0.086s
 user    0m0.178s
 sys     0m0.159s
+
 
 # Performance after dropping fs cache
 $ sync && echo 3 > /proc/sys/vm/drop_caches
