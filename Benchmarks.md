@@ -6,7 +6,7 @@ Hardware:
 * laptop: [MSI-GT683DXR](http://www.amazon.com/MSI-GT683DXR-423US-15-6-Inch-Gaming-Laptop/dp/B005F3TMWE)
 * storage: [Crucial M4 ssd](http://www.newegg.com/Product/Product.aspx?Item=N82E16820148443)
 
-Used the following script to generate the goss.json file [goss_generate_bench.sh], which adds the following tests:
+Used the following script to generate the goss.json file [goss_generate_bench.sh](https://gist.github.com/aelsabbahy/29fb2772001688be3285), which adds the following tests:
 * 100 files/dirs from /etc/
 * All users in /etc/passwd
 * All groups in /etc/groups
