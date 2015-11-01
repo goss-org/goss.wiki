@@ -18,19 +18,18 @@ Used the following script to generate the goss.json file [goss_generate_bench.sh
 ```bash
 # With warm FS cache the results are near instantaneous
 $ time goss validate --format nagios
-GOSS OK - Count: 929, Failed: 0, Duration: 0.078s
+GOSS OK - Count: 1049, Failed: 0, Duration: 0.080s
 
-real    0m0.086s
-user    0m0.178s
-sys     0m0.159s
+real    0m0.087s
+user    0m0.189s
+sys     0m0.152s
 
 
 # Performance after dropping fs cache
-$ sync && echo 3 > /proc/sys/vm/drop_caches
 $ time goss validate --format nagios
-GOSS OK - Count: 929, Failed: 0, Duration: 2.053s
+GOSS OK - Count: 1049, Failed: 0, Duration: 2.249s
 
-real    0m2.091s
-user    0m0.198s
-sys     0m0.264s
+real    0m2.289s
+user    0m0.195s
+sys     0m0.288s
 ```
