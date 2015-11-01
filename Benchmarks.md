@@ -26,6 +26,7 @@ sys     0m0.152s
 
 
 # Performance after dropping fs cache
+$ sudo bash -c 'sync && echo 3 > /proc/sys/vm/drop_caches'
 $ time goss validate --format nagios
 GOSS OK - Count: 1049, Failed: 0, Duration: 2.249s
 
