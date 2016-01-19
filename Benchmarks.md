@@ -27,7 +27,6 @@ $ sudo bash -c 'sync && echo 3 > /proc/sys/vm/drop_caches'
 $ time goss validate --format nagios
 GOSS OK - Count: 1122, Failed: 0, Duration: 0.069s
 goss validate --format nagios  0.10s user 0.12s system 238% cpu 0.093 total
-
 ```
 
 ## Old Laptop
