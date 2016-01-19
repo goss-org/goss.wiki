@@ -19,14 +19,20 @@ Sample benchmark on my laptop
 ### Results
 ```bash
 $ time goss validate --format nagios
-GOSS OK - Count: 1122, Failed: 0, Duration: 0.048s
-goss validate --format nagios  0.10s user 0.10s system 382% cpu 0.054 total
+GOSS OK - Count: 1122, Failed: 0, Duration: 0.052s
+
+real	0m0.057s
+user	0m0.104s
+sys	0m0.091s
 
 # Performance after dropping fs cache 
 $ sudo bash -c 'sync && echo 3 > /proc/sys/vm/drop_caches'
 $ time goss validate --format nagios
-GOSS OK - Count: 1122, Failed: 0, Duration: 0.069s
-goss validate --format nagios  0.10s user 0.12s system 238% cpu 0.093 total
+GOSS OK - Count: 1122, Failed: 0, Duration: 0.060s
+
+real	0m0.085s
+user	0m0.134s
+sys	0m0.093s
 ```
 
 ## Old Laptop
